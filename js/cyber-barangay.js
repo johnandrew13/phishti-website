@@ -125,7 +125,7 @@ export const CYBER_BARANGAY_ASSETS = {
       caption:
         'Step into Cyber Barangay, meet its residents, and discover a world where cybersecurity learning becomes an adventure.',
       poster: null,
-      videoSrc: '/assets/aistudio/202612081827_13917f10.mp4',
+      videoSrc: '[https://github.com/johnandrew13/phishti-releases/releases/download/v1.0-demo/202612081827_13917f10.mp4](https://github.com/johnandrew13/phishti-releases/releases/download/v1.0-demo/202612081827_13917f10.mp4)',
       theme: 'showcase',
     },
     // Suggested teaser clip: short basketball shot clip, brief glimpse of the Cyber Defender arcade battle,
@@ -137,7 +137,7 @@ export const CYBER_BARANGAY_ASSETS = {
       caption:
         "Explore interactive challenges, uncover hidden clues, and face a mysterious digital enemy in Mang Ben's cybersecurity adventure.",
       poster: null,
-      videoSrc: '/assets/aistudio/202612082003_e1921616.mp4',
+      videoSrc: '[https://github.com/johnandrew13/phishti-releases/releases/download/v1.0-demo/202612082003_e1921616.mp4](https://github.com/johnandrew13/phishti-releases/releases/download/v1.0-demo/202612082003_e1921616.mp4)',
       theme: 'ben',
     },
     // Suggested teaser clip: brief glimpse of the suspicious message, quick shot of the logbook comparison,
@@ -149,7 +149,7 @@ export const CYBER_BARANGAY_ASSETS = {
       caption:
         'Something suspicious is happening in Cyber Barangay. Can you investigate the evidence and help Aling Nena stay safe?',
       poster: null,
-      videoSrc: '/assets/aling-nena-gameplay.mp4',
+      videoSrc: '[https://github.com/johnandrew13/phishti-releases/releases/download/v1.0-demo/Aling_Nena__1___1245fa8a.mp4](https://github.com/johnandrew13/phishti-releases/releases/download/v1.0-demo/Aling_Nena__1___1245fa8a.mp4)',
       theme: 'nena',
     },
   },
