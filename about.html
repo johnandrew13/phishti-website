@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — PhishTi</title>
+    <meta
+      name="description"
+      content="Learn what PhishTi is, why phishing awareness matters for Grade 6 students and everyday learners, and how play makes online safety fun."
+    />
+    <meta property="og:title" content="About — PhishTi" />
+    <meta
+      property="og:description"
+      content="Learn what PhishTi is, why phishing awareness matters, and how gamification supports cybersecurity learning."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-link" aria-label="PhishTi Home">
+          <img
+            src="/assets/phishti-logo.webp"
+            alt="PhishTi"
+            class="brand-logo-img"
+            referrerpolicy="no-referrer"
+            decoding="async"
+          />
+        </a>
+
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a href="/index.html" class="nav-link">Home</a>
+          <a href="/about.html" class="nav-link" aria-current="page">About</a>
+          <a href="/characters.html" class="nav-link">Characters</a>
+          <a href="/cyber-barangay.html" class="nav-link">Cyber Barangay</a>
+          <a href="/download.html" class="nav-link">Download</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="/login.html" class="nav-link">Login</a>
+          <a href="/register.html" class="btn btn-primary btn-compact">Register</a>
+        </div>
+
+        <button
+          id="mobile-menu-toggle"
+          class="mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <svg data-icon="open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg data-icon="close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden>
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="/index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="/about.html" class="mobile-nav-link" aria-current="page">About</a></li>
+        <li><a href="/characters.html" class="mobile-nav-link">Characters</a></li>
+        <li><a href="/cyber-barangay.html" class="mobile-nav-link">Cyber Barangay</a></li>
+        <li><a href="/download.html" class="mobile-nav-link">Download</a></li>
+      </ul>
+      <div class="mobile-auth-group">
+        <a href="/login.html" class="btn btn-secondary">Login</a>
+        <a href="/register.html" class="btn btn-primary">Register</a>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Our Story</span>
+          <h1 class="page-title">About PhishTi</h1>
+          <p class="lead">
+            A friendly Filipino-inspired 3D adventure game made to help Grade 6 students and
+            everyday internet users spot phishing tricks and stay safe online.
+          </p>
+        </div>
+      </section>
+
+      <!-- What is PhishTi + Why We Built It -->
+      <section class="section">
+        <div class="container grid-2">
+          <article class="card card-hover">
+            <div class="icon-tile icon-tile-sky" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="6" width="20" height="12" rx="4" />
+                <path d="M6 12h4" />
+                <path d="M8 10v4" />
+                <circle cx="15" cy="11" r="1" fill="currentColor" />
+                <circle cx="17" cy="13" r="1" fill="currentColor" />
+              </svg>
+            </div>
+            <span class="eyebrow">01. What It Is</span>
+            <h2>What is PhishTi?</h2>
+            <p>
+              PhishTi turns online safety into a fun neighborhood adventure! Instead of reading long
+              pages of hard tech words, learners explore a colorful virtual barangay and learn how
+              to spot fake messages and scams.
+            </p>
+            <p>
+              It has two parts: this companion website where you can learn about the game, and the
+              standalone 3D desktop game built with <strong>Godot 4.7</strong> set inside
+              <strong>Cyber Barangay</strong>.
+            </p>
+          </article>
+
+          <article class="card card-hover">
+            <div class="icon-tile icon-tile-purple" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                <circle cx="12" cy="17" r="0.6" fill="currentColor" />
+              </svg>
+            </div>
+            <span class="eyebrow eyebrow-purple">02. The Problem</span>
+            <h2>Why we created PhishTi</h2>
+            <p>
+              Students and families use phones, chats, email, and social media every day for school
+              and staying in touch. Sadly, many people only learn about phishing after clicking a
+              fake link or losing access to an account.
+            </p>
+            <p>
+              We built PhishTi as a capstone project so young learners can practice spotting online
+              tricks inside a familiar, safe, Filipino-inspired world first.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Purpose & Learning Goals -->
+      <section class="section section-subtle">
+        <div class="container">
+          <div class="grid-asymmetric">
+            <div>
+              <span class="eyebrow eyebrow-sun">03. Learning Goals</span>
+              <h2 class="section-title">What learners can expect</h2>
+              <p class="lead">
+                Our goal is to make basic online safety feel simple, relatable, and memorable —
+                especially for Grade 6 learners and beginners.
+              </p>
+              <p class="mt-md">
+                By walking through Cyber Barangay as Luna or David, players can explore at their own
+                pace and build smart habits they can use every day on their phones and computers.
+              </p>
+              <div class="hero-actions mb-0">
+                <a href="/characters.html" class="btn btn-primary">Meet Luna &amp; David</a>
+                <a href="/cyber-barangay.html" class="btn btn-secondary">Tour Cyber Barangay</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="icon-tile icon-tile-leaf" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <h3>Planned Learning Objectives</h3>
+              <p class="mb-sm">
+                As new missions and activities arrive in the game, players will practice how to:
+              </p>
+              <ul class="clean-list">
+                <li>Spot common warning signs of phishing in texts, chats, and emails.</li>
+                <li>Tell the difference between real websites and fake look-alike links.</li>
+                <li>Keep passwords, one-time codes (OTPs), and personal info private.</li>
+                <li>Pause and double-check surprise messages before clicking or replying.</li>
+                <li>Ask a trusted adult or check official channels when unsure.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Phishing Awareness & Gamification Work Together -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow eyebrow-leaf">04. Learning Through Play</span>
+            <h2 class="section-title">Why games make online safety easier to remember</h2>
+          </div>
+
+          <div class="grid-2">
+            <article class="card-flat">
+              <div class="icon-tile icon-tile-sun" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                  <line x1="12" y1="9" x2="12" y2="13" />
+                  <circle cx="12" cy="17" r="0.6" fill="currentColor" />
+                </svg>
+              </div>
+              <h3>Why phishing awareness matters</h3>
+              <p>
+                Phishing tricks people using surprise, excitement, or rush — like saying you won a
+                free prize or your account will close today. Even a new phone cannot stop someone
+                from typing a password on a fake page.
+              </p>
+              <p>
+                Learning to notice small clues gives students and families a simple superpower to
+                stay protected online.
+              </p>
+            </article>
+
+            <article class="card-flat">
+              <div class="icon-tile icon-tile-purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+              </div>
+              <h3>How gamification helps</h3>
+              <p>
+                A boring handout is easy to forget. Walking around a bright neighborhood, seeing
+                everyday situations, and making choices in a game keeps learners curious and active!
+              </p>
+              <p>
+                Best of all, learners can test their instincts inside a safe practice world without
+                ever risking their real accounts or information.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Honest Current Stage Note -->
+      <section class="section-tight">
+        <div class="container">
+          <div class="notice-box notice-purple">
+            <strong>Where PhishTi is today:</strong> PhishTi is an active student capstone project.
+            The Godot 4.7 game currently lets players enter through <strong>Play as Guest</strong>,
+            choose between <strong>Luna</strong> and <strong>David</strong>, and explore the main
+            map. Interactive phishing missions, neighbor chats, and linked website–game accounts are
+            planned for upcoming updates.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="/index.html" class="footer-brand" aria-label="PhishTi Home">
+              <img
+                src="/assets/phishti-logo.webp"
+                alt="PhishTi"
+                class="footer-logo-img"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <p class="footer-desc">
+              A friendly Filipino-inspired cybersecurity learning adventure helping students and
+              everyday learners recognize phishing online.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Explore</h3>
+            <ul class="footer-links">
+              <li><a href="/index.html">Home</a></li>
+              <li><a href="/about.html">About PhishTi</a></li>
+              <li><a href="/characters.html">Characters</a></li>
+              <li><a href="/cyber-barangay.html">Cyber Barangay</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Game &amp; Access</h3>
+            <ul class="footer-links">
+              <li><a href="/download.html">Download</a></li>
+              <li><a href="/login.html">Login (Demo)</a></li>
+              <li><a href="/register.html">Register (Demo)</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">About the App</h3>
+            <ul class="footer-links">
+              <li>Built with Godot 4.7</li>
+              <li>Playable explorers: Luna &amp; David</li>
+              <li>Account pages: Demo preview</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 PhishTi Capstone Project. All rights reserved.</span>
+          <span>Cybersecurity learning made friendly</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

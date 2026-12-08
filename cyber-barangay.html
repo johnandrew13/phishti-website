@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber Barangay — PhishTi</title>
+    <meta
+      name="description"
+      content="Welcome to Cyber Barangay! Explore a colorful Filipino neighborhood where everyday places become opportunities to learn about cybersecurity, and meet Aling Nena and Mang Ben."
+    />
+    <meta property="og:title" content="Cyber Barangay — PhishTi" />
+    <meta
+      property="og:description"
+      content="Explore Cyber Barangay, the Filipino-inspired 3D neighborhood of PhishTi, featuring Aling Nena and Mang Ben."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="page-cyber-barangay">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-link" aria-label="PhishTi Home">
+          <img
+            src="/assets/phishti-logo.webp"
+            alt="PhishTi"
+            class="brand-logo-img"
+            referrerpolicy="no-referrer"
+            decoding="async"
+          />
+        </a>
+
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a href="/index.html" class="nav-link">Home</a>
+          <a href="/about.html" class="nav-link">About</a>
+          <a href="/characters.html" class="nav-link">Characters</a>
+          <a href="/cyber-barangay.html" class="nav-link" aria-current="page">Cyber Barangay</a>
+          <a href="/download.html" class="nav-link">Download</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="/login.html" class="nav-link">Login</a>
+          <a href="/register.html" class="btn btn-primary btn-compact">Register</a>
+        </div>
+
+        <button
+          id="mobile-menu-toggle"
+          class="mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <svg data-icon="open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg data-icon="close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden>
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="/index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="/about.html" class="mobile-nav-link">About</a></li>
+        <li><a href="/characters.html" class="mobile-nav-link">Characters</a></li>
+        <li><a href="/cyber-barangay.html" class="mobile-nav-link" aria-current="page">Cyber Barangay</a></li>
+        <li><a href="/download.html" class="mobile-nav-link">Download</a></li>
+      </ul>
+      <div class="mobile-auth-group">
+        <a href="/login.html" class="btn btn-secondary">Login</a>
+        <a href="/register.html" class="btn btn-primary">Register</a>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- Fiesta Banderitas inspired by the Cyber Barangay welcome arch -->
+      <div class="fiesta-strip cb-fiesta-vibrant" aria-hidden="true">
+        <svg viewBox="0 0 1440 32" preserveAspectRatio="none" fill="none">
+          <path d="M0 3 Q 360 16 720 5 T 1440 3" stroke="#96bfd1" stroke-width="1.4" fill="none" />
+          <polygon points="44,5 72,6 57,24" fill="#22a7b8" opacity="0.9" />
+          <polygon points="116,8 144,9 129,26" fill="#f7bf2c" opacity="0.94" />
+          <polygon points="188,10 216,11 201,28" fill="#ef6f6c" opacity="0.88" />
+          <polygon points="260,11 288,11 274,28" fill="#6c52cc" opacity="0.82" />
+          <polygon points="332,11 360,11 346,28" fill="#2e8b57" opacity="0.82" />
+          <polygon points="404,10 432,9 418,26" fill="#f7bf2c" opacity="0.94" />
+          <polygon points="476,8 504,7 490,25" fill="#1d86d8" opacity="0.88" />
+          <polygon points="548,7 576,6 562,24" fill="#ef6f6c" opacity="0.88" />
+          <polygon points="620,6 648,5 634,22" fill="#22a7b8" opacity="0.9" />
+          <polygon points="758,4 786,3 772,21" fill="#f7bf2c" opacity="0.94" />
+          <polygon points="830,3 858,2 844,20" fill="#ef6f6c" opacity="0.88" />
+          <polygon points="902,2 930,2 916,20" fill="#22a7b8" opacity="0.9" />
+          <polygon points="974,2 1002,2 988,20" fill="#6c52cc" opacity="0.82" />
+          <polygon points="1046,2 1074,3 1060,21" fill="#f7bf2c" opacity="0.94" />
+          <polygon points="1118,3 1146,4 1132,22" fill="#2e8b57" opacity="0.82" />
+          <polygon points="1190,4 1218,5 1204,22" fill="#ef6f6c" opacity="0.88" />
+          <polygon points="1262,4 1290,5 1276,22" fill="#1d86d8" opacity="0.88" />
+          <polygon points="1334,4 1362,4 1348,22" fill="#f7bf2c" opacity="0.94" />
+        </svg>
+      </div>
+
+      <!-- 1. CYBER BARANGAY HERO SECTION -->
+      <section class="cb3-hero">
+        <!-- Layered decorative sky elements behind content -->
+        <div class="cb3-hero-decor" aria-hidden="true">
+          <svg class="cb3-cloud cb3-cloud-left cb-float-slow" viewBox="0 0 180 72" fill="none">
+            <path d="M26 56h124a20 20 0 0 0 6-39 30 30 0 0 0-56-8 24 24 0 0 0-42 12A18 18 0 0 0 26 56Z" fill="#ffffff" fill-opacity="0.78" />
+          </svg>
+          <svg class="cb3-cloud cb3-cloud-right cb-float" viewBox="0 0 160 66" fill="none">
+            <path d="M22 52h112a18 18 0 0 0 5-35 27 27 0 0 0-50-7 22 22 0 0 0-38 10A16 16 0 0 0 22 52Z" fill="#ffffff" fill-opacity="0.72" />
+          </svg>
+          <svg class="cb3-sparkle cb3-sparkle-1 cb-float" width="30" height="30" viewBox="0 0 28 28" fill="#f7bf2c">
+            <path d="M14 1L17 11L27 14L17 17L14 27L11 17L1 14L11 11L14 1Z" />
+          </svg>
+          <svg class="cb3-sparkle cb3-sparkle-2 cb-float-slow" width="20" height="20" viewBox="0 0 24 24" fill="#ef6f6c">
+            <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z" />
+          </svg>
+          <svg class="cb3-leaf cb3-leaf-1 cb-float-slow" width="38" height="22" viewBox="0 0 38 22" fill="none">
+            <path d="M2 18C8 4 22 1 36 4C30 17 16 21 2 18Z" fill="#2e8b57" fill-opacity="0.24" />
+            <path d="M4 17C14 11 24 8 34 5" stroke="#2e8b57" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="container cb3-hero-inner">
+          <div class="cb3-hero-header" data-reveal>
+            <span class="cb3-eyebrow">Maligayang Pagdating · The World of PhishTi</span>
+            <h1 class="cb3-display-title">
+              Welcome to <span class="cb3-title-gradient">Cyber Barangay!</span>
+            </h1>
+            <p class="cb3-lead">
+              Explore a colorful Filipino neighborhood where everyday places become opportunities to
+              learn about cybersecurity.
+            </p>
+            <div class="cb3-hero-actions">
+              <a href="/download.html" class="btn btn-primary btn-lg cb3-btn-cta">
+                <span>Download the Game</span>
+                <svg class="icon-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#neighborhood" class="btn btn-secondary btn-lg cb3-btn-ghost">
+                <span>Explore the Neighborhood</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14" />
+                  <path d="m19 12-7 7-7-7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Large Polished Environment Showcase -->
+          <figure class="cb3-showcase" data-reveal>
+            <div class="cb3-showcase-frame">
+              <div class="cb3-showcase-stage">
+                <div id="cb-hero-stage-media" class="cb3-stage-media"></div>
+                <span id="cb-hero-view-badge" class="cb3-view-badge">Wide Overview</span>
+              </div>
+
+              <!-- Interactive Framing Switcher (Populated by /js/cyber-barangay.js) -->
+              <div
+                id="cb-hero-tabs"
+                class="cb3-view-tabs"
+                role="tablist"
+                aria-label="Cyber Barangay environment views"
+              ></div>
+            </div>
+            <figcaption id="cb-hero-caption" class="cb3-caption">
+              Actual in-development Godot 4.7 view of Cyber Barangay — featuring the welcome arch,
+              fiesta banderitas, basketball court, and neighborhood buildings.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Soft curved transition into neighborhood section -->
+        <div class="cb3-wave-divider" aria-hidden="true">
+          <svg viewBox="0 0 1440 56" preserveAspectRatio="none" fill="none">
+            <path d="M0 24 C 360 62, 1080 -12, 1440 30 L 1440 56 L 0 56 Z" fill="#faf7f0" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- 2. EXPLORE THE NEIGHBORHOOD — 5 LOCATION CARDS -->
+      <section id="neighborhood" class="section cb3-section-locations cb-anchor">
+        <div class="container">
+          <div class="cb3-section-header" data-reveal>
+            <span class="cb3-section-kicker cb3-kicker-turquoise">Explore the Neighborhood</span>
+            <h2 class="section-title">Familiar places around Cyber Barangay</h2>
+            <p class="lead">
+              Every corner of Cyber Barangay draws from the warmth of a real Filipino community.
+              Take a closer look at the five neighborhood landmarks shown in our current 3D world —
+              playable interiors and activities are planned for future updates.
+            </p>
+          </div>
+
+          <!-- Populated dynamically by /js/cyber-barangay.js (5 actual location crops) -->
+          <div id="cb-facilities-grid" class="cb3-locations-grid" data-reveal></div>
+        </div>
+      </section>
+
+      <!-- 3. MEET THE RESIDENTS — ALING NENA & MANG BEN -->
+      <section id="residents" class="section cb3-section-residents cb-anchor">
+        <div class="cb3-residents-bg-decor" aria-hidden="true">
+          <svg class="cb3-res-cloud cb-float-slow" viewBox="0 0 180 72" fill="none">
+            <path d="M26 56h124a20 20 0 0 0 6-39 30 30 0 0 0-56-8 24 24 0 0 0-42 12A18 18 0 0 0 26 56Z" fill="#ffffff" fill-opacity="0.7" />
+          </svg>
+          <svg class="cb3-res-star cb-float" width="26" height="26" viewBox="0 0 28 28" fill="#f7bf2c">
+            <path d="M14 1L17 11L27 14L17 17L14 27L11 17L1 14L11 11L14 1Z" />
+          </svg>
+        </div>
+
+        <div class="container cb3-residents-inner">
+          <div class="cb3-section-header cb3-header-centered" data-reveal>
+            <span class="cb3-section-kicker cb3-kicker-coral">Meet the Residents &amp; Missions</span>
+            <h2 class="section-title">Friendly neighbors waiting to say hello!</h2>
+            <p class="lead">
+              Preview the two core neighborhood missions planned with Mang Ben and Aling Nena. Each
+              mission turns an everyday barangay moment into a hands-on cybersecurity activity as
+              game development continues.
+            </p>
+          </div>
+
+          <!-- Populated dynamically by /js/cyber-barangay.js -->
+          <div id="cb-residents-grid" class="cb3-npc-grid" data-reveal></div>
+        </div>
+      </section>
+
+      <!-- 4. GENERAL GAMEPLAY PROMOTIONAL VIDEO (PLACEHOLDER) -->
+      <section id="gameplay-showcase" class="section cb3-section-video cb-anchor">
+        <div class="container">
+          <div class="cb3-section-header cb3-header-centered" data-reveal>
+            <span class="cb3-section-kicker cb3-kicker-turquoise">Gameplay Preview</span>
+            <h2 class="section-title">Meet Cyber Barangay</h2>
+            <p class="lead">
+              A short promotional teaser is on the way — introducing the world of PhishTi, its
+              friendly residents, and the adventure awaiting inside Cyber Barangay.
+            </p>
+          </div>
+
+          <!-- Populated dynamically with GENERAL_GAMEPLAY_TEASER -->
+          <div id="cb-general-video-mount" class="cb-video-featured-wrap" data-reveal></div>
+        </div>
+      </section>
+
+      <!-- 5. DISCOVER THE GAME EXPERIENCE -->
+      <section id="discover" class="section cb3-section-discover cb-anchor">
+        <div class="container">
+          <div class="cb3-section-header" data-reveal>
+            <span class="cb3-section-kicker cb3-kicker-sun">The Intended Experience</span>
+            <h2 class="section-title">There's More to Discover!</h2>
+            <p class="lead">
+              PhishTi is designed to feel like stepping into a lively adventure rather than sitting
+              down for a quiz. Here is what learners are intended to enjoy as the game grows.
+            </p>
+          </div>
+
+          <div class="cb-experience-grid" data-reveal>
+            <article class="cb-exp-card cb3-exp-turquoise">
+              <div class="icon-tile cb3-tile-turquoise" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                </svg>
+              </div>
+              <h3>Explore the neighborhood</h3>
+              <p>
+                Walk freely around a bright, sunny Filipino-inspired virtual community at your own
+                pace.
+              </p>
+            </article>
+
+            <article class="cb-exp-card cb3-exp-coral">
+              <div class="icon-tile cb3-tile-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18" />
+                  <path d="M5 21V7l7-4 7 4v14" />
+                  <path d="M9 21v-6h6v6" />
+                </svg>
+              </div>
+              <h3>Discover different facilities</h3>
+              <p>
+                Spot familiar local buildings from the Barangay Hall and Computer Shop to the
+                corner Tindahan and court.
+              </p>
+            </article>
+
+            <article class="cb-exp-card cb3-exp-purple">
+              <div class="icon-tile icon-tile-purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <h3>Meet friendly residents</h3>
+              <p>
+                Connect with welcoming neighbors like Aling Nena and Mang Ben in upcoming story
+                moments.
+              </p>
+            </article>
+
+            <article class="cb-exp-card cb-exp-card-wide cb3-exp-sun">
+              <div class="icon-tile icon-tile-sun" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <h3>Experience interactive cybersecurity activities</h3>
+              <p>
+                Practice recognizing everyday digital risks — from weak passwords to suspicious
+                messages — through upcoming hands-on neighborhood scenarios.
+              </p>
+            </article>
+
+            <article class="cb-exp-card cb-exp-card-wide cb3-exp-leaf">
+              <div class="icon-tile icon-tile-leaf" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="6" width="20" height="12" rx="4" />
+                  <path d="M6 12h4" />
+                  <path d="M8 10v4" />
+                  <circle cx="15" cy="11" r="1" fill="currentColor" />
+                  <circle cx="17" cy="13" r="1" fill="currentColor" />
+                </svg>
+              </div>
+              <h3>Learn through gameplay instead of traditional quizzes</h3>
+              <p>
+                Build smart online safety habits by playing, looking for clues, and making choices
+                inside a fun, safe practice world.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. FINAL CALL TO ACTION -->
+      <section class="section-tight cb3-cta-section">
+        <div class="container" data-reveal>
+          <div class="cb3-cta-panel">
+            <div class="cb3-cta-copy">
+              <span class="cb3-section-kicker cb3-kicker-turquoise">Ready to Explore?</span>
+              <h2 class="section-title mb-sm">Your Adventure Starts Here!</h2>
+              <p class="lead mb-0">
+                Discover PhishTi and get ready to explore a colorful Filipino neighborhood where
+                learning about cybersecurity becomes an adventure.
+              </p>
+            </div>
+            <div class="cta-panel-actions">
+              <a href="/download.html" class="btn btn-primary btn-lg cb3-btn-cta">
+                <span>Get the Game</span>
+                <svg class="icon-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+              <a href="/characters.html" class="btn btn-secondary btn-lg">Meet Luna &amp; David</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="/index.html" class="footer-brand" aria-label="PhishTi Home">
+              <img
+                src="/assets/phishti-logo.webp"
+                alt="PhishTi"
+                class="footer-logo-img"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+            <p class="footer-desc">
+              A friendly Filipino-inspired cybersecurity learning adventure helping students and
+              everyday learners stay safe online.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Explore</h3>
+            <ul class="footer-links">
+              <li><a href="/index.html">Home</a></li>
+              <li><a href="/about.html">About PhishTi</a></li>
+              <li><a href="/characters.html">Characters</a></li>
+              <li><a href="/cyber-barangay.html">Cyber Barangay</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Game &amp; Access</h3>
+            <ul class="footer-links">
+              <li><a href="/download.html">Download</a></li>
+              <li><a href="/login.html">Login (Demo)</a></li>
+              <li><a href="/register.html">Register (Demo)</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">About the App</h3>
+            <ul class="footer-links">
+              <li>Built with Godot 4.7</li>
+              <li>Playable explorers: Luna &amp; David</li>
+              <li>Account pages: Demo preview</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 PhishTi Capstone Project. All rights reserved.</span>
+          <span>Cybersecurity learning made friendly</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/cyber-barangay.js"></script>
+  </body>
+</html>

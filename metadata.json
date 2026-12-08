@@ -1,0 +1,6 @@
+{
+  "name": "PhishTi",
+  "description": "Companion website for PhishTi, a gamified cybersecurity learning adventure set in Cyber Barangay and built with Godot 4.7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
